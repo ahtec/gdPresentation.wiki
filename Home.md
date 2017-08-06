@@ -3,7 +3,7 @@ Welcome to the gdPresentation wiki!
 RUN?
 
 Easiest is to download the jar
-1go to the download place
+-1- go to the download place
 2type  java -Xms2048m -Xmx2048m  -jar  gdPresentation.jar  
 3or if you have jpeg and png 
 4type java -Xms2048m -Xmx2048m  -jar  gdPresentation.jar jpg jpeg png 
